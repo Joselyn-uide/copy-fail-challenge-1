@@ -83,6 +83,15 @@ EJECUCION DE LOS COMANDOS
 git config --global user.name "Joselyn Laguna"
 git config --global user.email "jolagunapu@uide.edu.ec"
 
+Commit 2 12:26 - 12:31
+modificacion de archivos cambie la linea 35 del qemu agregando el "-1" al challenge
+Instalacion de paquetes
+apt-get update && apt-get install -y zstd lz4
+apt-get update && apt-get install -y xz-utils
+3 make kernel
+4 make roofts
+make qemu
+
 ---
 
 *Basado en CVE-2026-31431 descubierto por Theori / Xint Code. Divulgado el 29 de abril de 2026.*
