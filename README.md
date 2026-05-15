@@ -92,6 +92,9 @@ apt-get update && apt-get install -y xz-utils
 4 make roofts
 make qemu
 
+
+Commit 3 12:51 - 1:00pm
+
 ---
 
 *Basado en CVE-2026-31431 descubierto por Theori / Xint Code. Divulgado el 29 de abril de 2026.*
