@@ -29,3 +29,14 @@ Ejemplo rápido:
 # Dentro de la VM QEMU, ejecuta el comando de evidencia del hito
 # Luego copia el texto y guárdalo aquí
 ```
+
+=== HITO 1: KERNEL VULNERABLE CONFIRMADO ===
+Fecha: Fri May 15 18:02:51 UTC 2026
+Hostname: copy-fail-Joselyn-uide
+Kernel: 6.12.0
+Identidad: uid=1001(student) gid=1001(student) groups=1001(student)
+Módulos AF_ALG:
+lsmod: can't open '/proc/modules': No such file or directory
+(no encontrado con lsmod)
+algif_aead en /proc/modules:
+(no encontrado)
