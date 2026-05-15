@@ -78,6 +78,12 @@ copy-fail-challenge/
 - ❌ El hostname de tu VM debe ser único (viene de `git config user.name`)
 - ⏱ Todos los commits deben tener timestamp dentro de la ventana del examen
 
+Commit 1 12:02 - 12:07
+EJECUCION DE LOS COMANDOS
+git config --global user.name "Joselyn Laguna"
+git config --global user.email "jolagunapu@uide.edu.ec"
+
 ---
 
 *Basado en CVE-2026-31431 descubierto por Theori / Xint Code. Divulgado el 29 de abril de 2026.*
+
